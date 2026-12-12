@@ -1,0 +1,277 @@
+﻿Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Labels,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Relates),Inward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Outward issue link (Relates),Attachment,Custom field (Acceptance Criteria),Custom field (Actual Result),Custom field (Actual Result),Custom field (Development),Custom field (Endpoint),Custom field (Enviromnt),Custom field (Expected Result),Custom field (Expected Result),Custom field (Expected Result),Custom field (Expected Result),Custom field (Expected Result),Custom field (Expected Result),Custom field (HTTP method),Custom field (Issue color),Custom field (Module),Custom field (Precondition),Custom field (Precondition),Custom field (Precondition),Custom field (Precondition),Custom field (Precondition),Custom field (Precondition),Custom field (Precondition),Custom field (Priority),Custom field (Priority),Custom field (Priority),Custom field (Rank),Custom field (Severity),Custom field (Severity),Custom field (Severity),Custom field (Severity),Sprint,Custom field (Start date),Custom field (Status),Custom field (Status),Custom field (Status),Custom field (Status),Custom field (Steps),Custom field (Steps),Custom field (Steps),Custom field (Steps),Custom field (Steps),Custom field (Story point estimate),Custom field (Suite),Custom field (Team),Custom field (Test Envirment),Custom field (Test Envirment),Custom field (Test data ),Custom field (Vulnerability),Custom field (steps),Custom field (steps),Parent,Parent key,Parent summary,Status category,Status category changed
+US-09: Manage Bank Branches,BTMS-9,10103,Story,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,22/Nov/26 11:29 AM,23/Nov/26 2:48 PM,22/Nov/26 3:45 PM,23/Nov/26 2:48 PM,,0,,"*User Story*
+
+As a bank administrator, I want to add and manage branches so that banking operations can be organized by location.
+
+*Acceptance Criteria*
+
+* Branches can be created with valid information.
+* Branch name is mandatory.
+* Branch ID must be auto-generated and unique.
+* Existing branch information can be updated.",,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,,,,,,,,,,,,,,,,,0|i000lp:,,,,,BTMS Sprint 1,,,,,,,,,,,2.0,,,,,,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 2:48 PM
+US-10: Manage Bank Employees,BTMS-10,10104,Story,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,22/Nov/26 11:29 AM,23/Nov/26 2:48 PM,28/Nov/26 11:43 AM,23/Nov/26 2:48 PM,,0,,"*User Story*
+
+As a bank administrator, I want to add and manage employees so that each employee is assigned to a valid branch.
+
+*Acceptance Criteria*
+
+* Employee name is mandatory.
+* Employee must be linked to an existing branch.
+* Invalid branch IDs must be rejected.
+* Employee ID must be auto-generated.
+* Existing employee information can be updated.
+
+h2. ",,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,,,,,,,,,,,,,,,,,0|i000lt:,,,,,BTMS Sprint 1,,,,,,,,,,,3.0,,,,,,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 2:48 PM
+Branches & Employees,BTMS-15,10109,Epic,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,22/Nov/26 11:35 AM,23/Nov/26 2:48 PM,23/Nov/26 2:48 PM,23/Nov/26 2:48 PM,,0,,,,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,,,,,,,,,,BTMS-21,BTMS-26,BTMS-28,BTMS-31,BTMS-33,BTMS-35,BTMS-37,BTMS-40,BTMS-42,BTMS-47,BTMS-50,BTMS-53,BTMS-59,BTMS-61,BTMS-70,BTMS-71,BTMS-73,BTMS-74,BTMS-76,BTMS-79,BTMS-81,BTMS-86,BTMS-88,BTMS-90,BTMS-92,BTMS-93,BTMS-94,BTMS-95,BTMS-98,BTMS-99,BTMS-102,BTMS-103,BTMS-105,BTMS-108,BTMS-111,BTMS-116,BTMS-117,BTMS-118,BTMS-119,BTMS-121,BTMS-123,BTMS-148,BTMS-152,BTMS-154,BTMS-156,BTMS-158,,,,,{},,,,,,,,,,dark_purple,,,,,,,,,,,,0|i000ms:,,,,,,,,,,,,,,,,,,,,,,,,,,,,Done,23/Nov/26 2:48 PM
+ Insert branch with all valid data,BTMS-21,10115,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 1:40 PM,23/Nov/26 2:48 PM,23/Nov/26 9:49 AM,23/Nov/26 2:48 PM,,0,positive,Verify insert branch with all valid data.,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Branch created successfully
+",,,,,,,,,"Database BTMS selected, base script executed (Branches: 4 rows, Employees: 8 rows), run inside a transaction",,,,,,,0|i000o7:,,,,,BTMS Sprint 1,,,,Pass,,,,"
+
+{code:sql}USE BTMS;
+START TRANSACTION;
+INSERT INTO Branches (name, location) VALUES ('Alex Branch', 'Alexandria, Egypt');
+SELECT * FROM Branches ORDER BY branch_id;
+ROLLBACK;{code}",,,,,,,,"name = 'Alex Branch', location = 'Alexandria, Egypt'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 2:48 PM
+Insert branch with all valid data,BTMS-26,10120,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 1:49 PM,23/Nov/26 9:51 AM,23/Nov/26 11:37 AM,23/Nov/26 9:51 AM,,0,positive,Verify adding a new branch with valid name and location,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Branch created successfully,,,,,,,,,"Branches table exists with the 4 base branches (branch_id 1-4), and 'Alex Branch' does not exist",,,,,,,0|i000pg:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+INSERT INTO Branches (name, location) VALUES ('Alex Branch', 'Alexandria, Egypt');
+SELECT * FROM Branches ORDER BY branch_id;
+ROLLBACK;{code}",,,,,,,,"name = 'Alex Branch', location = 'Alexandria, Egypt",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 9:51 AM
+Insert branch with minimum valid name,BTMS-28,10122,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 1:52 PM,23/Nov/26 9:51 AM,23/Nov/26 11:37 AM,23/Nov/26 9:51 AM,,0,positive,Verify adding a branch whose name is a single character,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Branch created successfully,,,,,,,,,Branches table exists with the 4 base branches,,,,,,,0|i000pt:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Branches (name, location) VALUES ('A', 'Cairo');
+SELECT * FROM Branches ORDER BY branch_id;
+ROLLBACK;{code}",,,,,,,,"name = 'A', location = 'Cairo'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 9:51 AM
+Insert branch with NULL location,BTMS-31,10125,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 1:54 PM,23/Nov/26 9:51 AM,23/Nov/26 11:37 AM,23/Nov/26 9:51 AM,,0,positive,Verify adding a branch without a location (location is nullable),,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Branch created successfully,,,,,,,,,Branches table exists with the 4 base branches,,,,,,,0|i000q5:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Branches (name, location) VALUES ('No Location Branch', NULL);
+SELECT * FROM Branches ORDER BY branch_id;
+ROLLBACK;{code}",,,,,,,,"name = 'No Location Branch', location = NULL",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 9:51 AM
+Insert branch with location containing numbers,BTMS-33,10127,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 1:55 PM,23/Nov/26 9:51 AM,23/Nov/26 11:37 AM,23/Nov/26 9:51 AM,,0,positive,Verify adding a branch whose location contains digits,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Branch created successfully,,,,,,,,,Branches table exists with the 4 base branches,,,,,,,0|i000qs:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}START TRANSACTION;
+INSERT INTO Branches (name, location) VALUES ('Tahrir Branch', '15 Tahrir St, Cairo');
+SELECT * FROM Branches ORDER BY branch_id;
+ROLLBACK;{code}",,,,,,,,"name = 'Tahrir Branch', location = '15 Tahrir St, Cairo",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 9:51 AM
+Insert branch with special characters in name,BTMS-35,10129,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 1:56 PM,23/Nov/26 9:51 AM,23/Nov/26 11:37 AM,23/Nov/26 9:51 AM,,0,positive,Verify adding a branch whose name contains special characters,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Branch created successfully,,,,,,,,,Branches table exists with the 4 base branches,,,,,,,0|i000rd:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Branches (name, location) VALUES ('Branch #1 & Co. (Main)', 'Cairo');
+SELECT * FROM Branches ORDER BY branch_id;
+ROLLBACK;{code}",,,,,,,,"name = 'Branch #1 & Co. (Main)', location = 'Cairo'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 9:51 AM
+Insert branch with Arabic name,BTMS-37,10131,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 1:58 PM,23/Nov/26 9:51 AM,23/Nov/26 11:38 AM,23/Nov/26 9:51 AM,,0,positive,Verify adding a branch with an Arabic name and location,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Branch created successfully and the Arabic text is stored correctly,,,,,,,,,Branches table exists with the 4 base branches,,,,,,,0|i000rw:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Branches (name, location) VALUES ('فرع المعادي', 'القاهرة');
+SELECT * FROM Branches ORDER BY branch_id;
+ROLLBACK;{code}",,,,,,,,"name = 'فرع المعادي', location = 'القاهرة'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 9:51 AM
+Update branch name,BTMS-40,10134,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 1:59 PM,23/Nov/26 9:56 AM,23/Nov/26 11:38 AM,23/Nov/26 9:51 AM,,0,positive,Verify updating the name of an existing branch,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Name updated successfully ,,,,,,,,,Branch with branch_id = 1 exists,,,,,,,0|i000sh:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}UPDATE Branches SET name = 'Nasr City Main Branch' WHERE branch_id = 1;
+SELECT * FROM Branches WHERE branch_id = 1;
+ROLLBACK;{code}",,,,,,,,"branch_id = 1, new name = 'Nasr City Main Branch'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 9:51 AM
+Update branch location,BTMS-42,10136,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:01 PM,23/Nov/26 9:52 AM,23/Nov/26 11:38 AM,23/Nov/26 9:52 AM,,0,positive,Verify updating the location of an existing branch,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Location updated successfully,,,,,,,,,Branch with branch_id = 2 exists,,,,,,,0|i000sv:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+UPDATE Branches SET location = 'New Maadi, Cairo' WHERE branch_id = 2;
+SELECT * FROM Branches WHERE branch_id = 2;
+{code}",,,,,,,,"branch_id = 2, new location = 'New Maadi, Cairo'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 9:52 AM
+Update name and location together,BTMS-47,10141,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:03 PM,23/Nov/26 11:39 AM,24/Nov/26 1:12 PM,23/Nov/26 11:39 AM,,0,positive,Verify updating both name and location of a branch in one statement,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Both fields updated,,,,,,,,,Branch with branch_id = 3 exists,,,,,,,0|i000tp:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+UPDATE Branches SET name = 'Giza Main Branch', location = 'Dokki, Giza' WHERE branch_id = 3;
+SELECT * FROM Branches WHERE branch_id = 3;{code}",,,,,,,,"branch_id = 3, name = 'Giza Main Branch', location = 'Dokki, Giza'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 11:39 AM
+Update location to NULL,BTMS-50,10144,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:05 PM,23/Nov/26 10:34 AM,23/Nov/26 11:39 AM,23/Nov/26 10:34 AM,,0,positive,Verify setting the location of an existing branch to NULL,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Location becomes NULL,,,,,,,,,Branch with branch_id = 4 exists and has a location,,,,,,,0|i000up:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}UPDATE Branches SET location = NULL WHERE branch_id = 4;
+SELECT * FROM Branches WHERE branch_id = 4;
+{code}",,,,,,,,"branch_id = 4, location = NULL",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:34 AM
+Update branch using existing branch ID,BTMS-53,10147,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:07 PM,23/Nov/26 10:34 AM,23/Nov/26 11:40 AM,23/Nov/26 10:34 AM,,0,positive,Verify that an update with an existing branch ID affects only the targeted branch,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Correct branch updated, other branches unchanged",,,,,,,,,Branches table has the 4 base branches,,,,,,,0|i000vd:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}UPDATE Branches SET name = 'Maadi Updated Branch' WHERE branch_id = 2;
+SELECT * FROM Branches ORDER BY branch_id;{code}",,,,,,,,"branch_id = 2, new name = 'Maadi Updated Branch'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:34 AM
+Insert branch with NULL name,BTMS-59,10153,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:12 PM,23/Nov/26 10:34 AM,,23/Nov/26 10:34 AM,,0,negitave,Verify that a branch cannot be created without a name,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Insert rejected, Error Column 'name' cannot be null",,,,,,,,,Branches table exists and the name column is NOT NULL,,,,,,,0|i000wj:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+INSERT INTO Branches (name, location) VALUES (NULL, 'Cairo');
+{code}",,,,,,,,"name = NULL, location = 'Cairo'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:34 AM
+Insert branch with duplicate branch ID,BTMS-61,10155,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:13 PM,23/Nov/26 10:34 AM,,23/Nov/26 10:34 AM,,0,negitave,Verify that a branch cannot be created with an existing branch_id,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Duplicate PK rejected, Error ",,,,,,,,,Branch with branch_id = 1 already exists,,,,,,,0|i000wt:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+INSERT INTO Branches (branch_id, name, location) VALUES (1, 'Dup ID Branch', 'Cairo');{code}",,,,,,,,"branch_id = 1, name = 'Dup ID Branch', location = 'Cairo'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:34 AM
+Insert branch with empty name,BTMS-70,10164,Test Case,fail,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:23 PM,23/Nov/26 11:28 AM,23/Nov/26 11:40 AM,23/Nov/26 10:17 AM,,0,negitave,Verify how the current schema handles an empty branch name,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,BTMS-152,BTMS-158,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Accepted by current schema (known limitation: no CHECK on empty name),,,,,,,,,Branches table exists with no CHECK constraint on name,,,,,,,0|i000z5:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+INSERT INTO Branches (name, location) VALUES ('', 'Cairo');
+SELECT * FROM Branches ORDER BY branch_id;
+{code}",,,,,,,,"name = '' (empty string), location = 'Cairo'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:17 AM
+Insert branch with duplicate name,BTMS-71,10165,Test Case,fail,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:25 PM,23/Nov/26 10:46 AM,23/Nov/26 11:41 AM,23/Nov/26 10:17 AM,,0,negitave,Verify how the current schema handles a duplicate branch name,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,BTMS-148,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Accepted by current schema (known limitation: no UNIQUE on name),,,,,,,,,"Branches table exists with no CHECK constraint on nameBranch 'Maadi Branch' already exists and there is no UNIQUE constraint on name
+",,,,,,,0|i000zg:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+INSERT INTO Branches (name, location) VALUES ('Maadi Branch', 'Maadi, Cairo');
+SELECT * FROM Branches WHERE name = 'Maadi Branch';{code}",,,,,,,,"'Maadi Branch', location = 'Maadi, Cairo'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:17 AM
+Update branch name to NULL,BTMS-73,10167,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:26 PM,23/Nov/26 10:34 AM,23/Nov/26 11:42 AM,23/Nov/26 10:34 AM,,0,negitave,Verify that an existing branch name cannot be updated to NULL,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Update rejected, Error ",,,,,,,,,Branch with branch_id = 2 exists,,,,,,,0|i000zt:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+UPDATE Branches SET name = NULL WHERE branch_id = 2;{code}",,,,,,,,"branch_id = 2, name = NULL",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:34 AM
+Update using non-existing branch ID,BTMS-74,10168,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:28 PM,23/Nov/26 10:34 AM,23/Nov/26 11:42 AM,23/Nov/26 10:34 AM,,0,negitave,Verify that updating a branch that does not exist changes nothing,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"No records updated (0 rows affected, no error)",,,,,,,,,No branch with branch_id = 9999 exists,,,,,,,0|i000zv:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+UPDATE Branches SET location = 'Test' WHERE branch_id = 9999;{code}",,,,,,,,branch_id = 9999,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:34 AM
+Delete branch that has employees,BTMS-76,10170,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:29 PM,23/Nov/26 10:35 AM,23/Nov/26 11:42 AM,23/Nov/26 10:35 AM,,0,negitave,Verify that a branch with employees cannot be deleted,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Delete rejected, Error …",,,,,,,,,Branch 1 exists and has employees assigned to it (employee_id 1 and 9),,,,,,,0|i00105:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+DELETE FROM Branches WHERE branch_id = 1;
+{code}",,,,,,,,branch_id = 1,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Delete branch without employees,BTMS-79,10173,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:30 PM,23/Nov/26 10:35 AM,23/Nov/26 11:44 AM,23/Nov/26 10:35 AM,,0,negitave,Verify that a branch with no employees can be deleted,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Branch deleted successfully ,,,,,,,,,Branches table exists and 'Temp Branch' does not exist,,,,,,,0|i0010z:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+INSERT INTO Branches (name, location) VALUES ('Temp Branch', 'Cairo');
+DELETE FROM Branches WHERE name = 'Temp Branch';
+SELECT * FROM Branches ORDER BY branch_id;{code}",,,,,,,,"name = 'Temp Branch', location = 'Cairo' (no employees assigned)",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Update branch ID referenced by employees,BTMS-81,10175,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:31 PM,23/Nov/26 10:35 AM,23/Nov/26 11:44 AM,23/Nov/26 10:35 AM,,0,negitave,Verify that the ID of a branch referenced by employees cannot be changed,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Update rejected due to FK, Error",,,,,,,,,Branch 1 exists and is referenced by employees in the Employees table,,,,,,,0|i0011j:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+UPDATE Branches SET branch_id = 100 WHERE branch_id = 1;{code}",,,,,,,,branch_id 1 → 100,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Insert employee with valid data,BTMS-86,10180,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:38 PM,23/Nov/26 10:35 AM,23/Nov/26 10:35 AM,23/Nov/26 10:35 AM,,0,positive,Verify adding a new employee to an existing branch,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Employee created,,,,,,,,,Employees table exists and Branch 1 exists,,,,,,,0|i0012s:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+INSERT INTO Employees (full_name, branch_id) VALUES ('Test Employee', 1);
+SELECT * FROM Employees ORDER BY employee_id;{code}",,,,,,,,"full_name = 'Test Employee', branch_id = 1",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Insert multiple employees in same branch,BTMS-88,10182,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:40 PM,23/Nov/26 10:35 AM,23/Nov/26 10:35 AM,23/Nov/26 10:35 AM,,0,positive,Verify adding several employees to the same branch in one statement,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,All employees created,,,,,,,,,Employees table exists and Branch 1 exists,,,,,,,0|i00135:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+INSERT INTO Employees (full_name, branch_id) VALUES ('Emp One', 1), ('Emp Two', 1), ('Emp Three', 1);
+SELECT * FROM Employees WHERE branch_id = 1;{code}",,,,,,,,"'Emp One', 'Emp Two', 'Emp Three', all with branch_id = 1",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Insert employee in another existing branch,BTMS-90,10184,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:41 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,positive,Verify adding an employee to a different existing branch,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Employee created,,,,,,,,,"Employees table exists and Branch 2 exists
+",,,,,,,0|i0013g:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Employees (full_name, branch_id) VALUES ('Emp Maadi', 2);
+SELECT * FROM Employees ORDER BY employee_id;{code}",,,,,,,,"full_name = 'Emp Maadi', branch_id = 2",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Update employee full name,BTMS-92,10186,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:42 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,positive,Verify updating the full name of an existing employee,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Name updated,,,,,,,,,Employee with employee_id = 1 exists,,,,,,,0|i0013p:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}UPDATE Employees SET full_name = 'Ahmed Hassan' WHERE employee_id = 1;
+SELECT * FROM Employees WHERE employee_id = 1;
+{code}",,,,,,,,"employee_id = 1, new name = 'Ahmed Hassan'",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Update employee branch,BTMS-93,10187,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:43 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,positive,Verify moving an employee to another existing branch,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Branch updated,,,,,,,,,Employee with employee_id = 2 exists and Branch 2 exists,,,,,,,0|i00144:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}UPDATE Employees SET branch_id = 2 WHERE employee_id = 2;
+SELECT * FROM Employees WHERE employee_id = 2;
+{code}",,,,,,,,"employee_id = 2, new branch_id = 2",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Update employee name and branch,BTMS-94,10188,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:44 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,positive,Verify updating both name and branch of an employee in one statement,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Both updated,,,,,,,,,Employee with employee_id = 3 exists and Branch 3 exists,,,,,,,0|i0014b:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}UPDATE Employees SET full_name = 'Mona Ali', branch_id = 3 WHERE employee_id = 3;
+SELECT * FROM Employees WHERE employee_id = 3;{code}",,,,,,,,"employee_id = 3, full_name = 'Mona Ali', branch_id = 3",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Delete existing employee,BTMS-95,10189,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:45 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,positive,Verify deleting an existing employee,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Employee deleted,,,,,,,,,Employee with employee_id = 7 exists,,,,,,,0|i0014p:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}DELETE FROM Employees WHERE employee_id = 7;
+SELECT * FROM Employees ORDER BY employee_id;
+{code}",,,,,,,,employee_id = 7,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Insert employee with Arabic name,BTMS-98,10192,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:47 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,positive,Verify adding an employee with an Arabic name,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Employee created and the Arabic name is stored correctly,,,,,,,,,"Employee with employee_id = 7 existsEmployees table exists, Branch 1 exists,",,,,,,,0|i0015d:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Employees (full_name, branch_id) VALUES ('محمد علي', 1);
+SELECT * FROM Employees ORDER BY employee_id;{code}",,,,,,,,"full_name = 'محمد علي', branch_id = 1",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Insert employee with special characters in name,BTMS-99,10193,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:48 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,positive,"Verify adding an employee whose name contains an apostrophe, hyphen and period",,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Employee created,,,,,,,,,Employees table exists and Branch 1 exists,,,,,,,0|i0015p:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Employees (full_name, branch_id) VALUES ('O''Connor-Smith Jr.', 1);
+SELECT * FROM Employees ORDER BY employee_id;{code}",,,,,,,,"full_name = O'Connor-Smith Jr., branch_id = 1",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Insert employee with NULL full_name,BTMS-102,10196,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:50 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,negitave,Verify that an employee cannot be created without a name,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Insert rejected, Error ",,,,,,,,,Employees table exists and full_name is NOT NULL,,,,,,,0|i00167:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+INSERT INTO Employees (full_name, branch_id) VALUES (NULL, 1);{code}",,,,,,,,"full_name = NULL, branch_id = 1",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Insert employee with NULL branch_id,BTMS-103,10197,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:51 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,negitave,Verify that an employee cannot be created without a branch,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Insert rejected, Error ",,,,,,,,,Employees table exists and branch_id is NOT NULL,,,,,,,0|i0016h:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Employees (full_name, branch_id) VALUES ('No Branch', NULL);{code}",,,,,,,,"full_name = 'No Branch', branch_id = NULL",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Insert employee with invalid branch_id,BTMS-105,10199,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:52 PM,23/Nov/26 10:35 AM,,23/Nov/26 10:35 AM,,0,negitave,Verify that an employee cannot be linked to a branch that does not exist,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Insert rejected, Error ",,,,,,,,,No branch with branch_id = 9999 exists,,,,,,,0|i0016s:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Employees (full_name, branch_id) VALUES ('Ghost', 9999);
+{code}",,,,,,,,"full_name = 'Ghost', branch_id = 9999",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:35 AM
+Insert employee with duplicate employee_id,BTMS-108,10202,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:55 PM,23/Nov/26 10:36 AM,,23/Nov/26 10:35 AM,,0,negitave,Verify that an employee cannot be created with an existing employee_id,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Insert rejected Duplicate, Error ",,,,,,,,,Employee with employee_id = 1 already exists,,,,,,,0|i0017g:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Employees (employee_id, full_name, branch_id) VALUES (1, 'Dup Emp', 1);
+{code}",,,,,,,,"employee_id = 1, full_name = 'Dup Emp', branch_id = 1",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:36 AM
+Update employee name to NULL ,BTMS-111,10205,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 2:57 PM,23/Nov/26 10:36 AM,,23/Nov/26 10:36 AM,,0,negitave,Verify that an employee name cannot be updated to NULL,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Update rejected, Error",,,,,,,,,Employee with employee_id = 2 exists,,,,,,,0|i00187:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}UPDATE Employees SET full_name = NULL WHERE employee_id = 2;{code}",,,,,,,,"employee_id = 2, full_name = NULL",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:36 AM
+Update employee branch_id to invalid ID,BTMS-116,10210,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 3:14 PM,23/Nov/26 10:36 AM,,23/Nov/26 10:36 AM,,0,negitave,Verify that an employee cannot be moved to a branch that does not exist,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Update rejected, Error",,,,,,,,,Employee with employee_id = 2 exists and no branch with branch_id = 9999 exists,,,,,,,0|i0019g:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}UPDATE Employees SET branch_id = 9999 WHERE employee_id = 2;{code}",,,,,,,,"employee_id = 2, branch_id = 9999",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:36 AM
+Update using non-existing employee_id,BTMS-117,10211,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 3:15 PM,23/Nov/26 10:36 AM,23/Nov/26 11:44 AM,23/Nov/26 10:36 AM,,0,negitave,Verify that updating an employee that does not exist changes nothing,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"No records updated (0 rows affected, no error)",,,,,,,,,No employee with employee_id = 9999 exists,,,,,,,0|i0019j:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}
+UPDATE Employees SET full_name = 'X' WHERE employee_id = 9999;{code}",,,,,,,,employee_id = 9999,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:36 AM
+Insert employee with empty full_name,BTMS-118,10212,Test Case,fail,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 3:17 PM,23/Nov/26 11:07 AM,23/Nov/26 11:45 AM,23/Nov/26 10:34 AM,,0,negitave,Verify how the current schema handles an empty employee name,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,BTMS-154,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Accepted by current schema (known limitation: no CHECK on empty name),,,,,,,,,Employees table exists with no CHECK constraint on full_name,,,,,,,0|i0019t:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Employees (full_name, branch_id) VALUES ('', 1);
+SELECT * FROM Employees ORDER BY employee_id;{code}",,,,,,,,"full_name = '' (empty string), branch_id = 1",,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:34 AM
+Delete employee with no approval responsibility,BTMS-119,10213,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 3:18 PM,23/Nov/26 10:36 AM,23/Nov/26 10:36 AM,23/Nov/26 10:36 AM,,0,negitave,Verify that an employee with no approval responsibility can be deleted,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,Delete successful,,,,,,,,,Employee with employee_id = 8 exists and is not responsible for any transaction approvals,,,,,,,0|i0019v:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}DELETE FROM Employees WHERE employee_id = 8;
+SELECT * FROM Employees ORDER BY employee_id;{code}",,,,,,,,employee_id = 8,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:36 AM
+Delete employee responsible for transaction approvals,BTMS-121,10215,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 3:23 PM,23/Nov/26 11:46 AM,23/Nov/26 11:45 AM,23/Nov/26 11:46 AM,,0,negitave,Verify that an employee responsible for transaction approvals should not be deletable,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Must be rejected, but requires additional schema support",,,,,,,,,Employee with employee_id = 1 exists and is treated as an approver (the current schema has no approver column or table),,,,,,,0|i001a5:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}DELETE FROM Employees WHERE employee_id = 1;
+SELECT * FROM Employees WHERE employee_id = 1;{code}",,,,,,,,employee_id = 1,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 11:46 AM
+Update employee_id to duplicate existing ID,BTMS-123,10217,Test Case,pass,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,Done,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,22/Nov/26 3:24 PM,23/Nov/26 10:36 AM,,23/Nov/26 10:36 AM,,0,negitave,Verify that an employee_id cannot be changed to one that already exists,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,{},,,,,,"Duplicate is rejected, Error",,,,,,,,,Employees with employee_id = 1 and employee_id = 2 both exist,,,,,,,0|i001as:,,,,,BTMS Sprint 1,,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}UPDATE Employees SET employee_id = 2 WHERE employee_id = 1;{code}",,,,,,,,employee_id 1 → 2,,,,10109,BTMS-15,Branches & Employees,Done,23/Nov/26 10:36 AM
+Branches table accepts duplicate branch names,BTMS-148,10242,Bug,In Progress,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,23/Nov/26 10:46 AM,23/Nov/26 11:20 AM,23/Nov/26 11:41 AM,,,0,,"The Branches table has no UNIQUE constraint on the {{name}} column, so two branches with the same name can be created. This causes confusion in reports and searches.",,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-71,BTMS-15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,23/Nov/26 11:20 AM;ug:064f3984-cdbd-4c1c-a03d-b5297d2583ce;Screenshot (82).png;https://sherryezz04.atlassian.net/rest/api/3/attachment/content/10017,,,Insert succeeded (1 row affected) and the SELECT returned 2 branches with the same name,{},,,,,Insert rejected with Error 1062 (Duplicate entry),,,,,,,,,,,,,,,,Medium,0|i001gh:,,Medium,,,BTMS Sprint 1,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Branches (name, location) VALUES ('Maadi Branch', 'Maadi, Cairo');
+SELECT * FROM Branches WHERE name = 'Maadi Branch';{code}",,,,,,,,,,,,,10109,BTMS-15,Branches & Employees,In Progress,23/Nov/26 11:14 AM
+Employees table accepts an empty full_name,BTMS-154,10248,Bug,In Progress,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,23/Nov/26 11:07 AM,23/Nov/26 11:14 AM,23/Nov/26 11:45 AM,,,0,,in the Employees table. The full name column accepts an empty string.,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,BTMS-118,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,23/Nov/26 11:07 AM;ug:064f3984-cdbd-4c1c-a03d-b5297d2583ce;Screenshot (80).png;https://sherryezz04.atlassian.net/rest/api/3/attachment/content/10015,,,Insert succeeded (1 row affected) and a branch with an empty name was stored,{},,,,,Insert rejected,,,,,,,,,,,,,,,,Medium,0|i001hn:,,Medium,,,BTMS Sprint 1,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Employees (full_name, branch_id) VALUES ('', 1);
+SELECT * FROM Employees ORDER BY employee_id;{code}",,,,,,,,,,,,,10109,BTMS-15,Branches & Employees,In Progress,23/Nov/26 11:14 AM
+Employees table accepts duplicate employees in the same branch,BTMS-156,10250,Bug,In Progress,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,23/Nov/26 11:18 AM,23/Nov/26 11:28 AM,23/Nov/26 11:18 AM,,,0,,Nothing prevents inserting the same employee name twice in the same branch. 'Ahmed Mohamed' already exists in Branch 1 (employee_id 9) and a second one can be added.,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,BTMS-122,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,23/Nov/26 11:19 AM;ug:064f3984-cdbd-4c1c-a03d-b5297d2583ce;Screenshot (81).png;https://sherryezz04.atlassian.net/rest/api/3/attachment/content/10016,,,Insert succeeded (1 row affected) and the SELECT returned 2 rows,{},,,,,Insert rejected (duplicate employee in the same branch),,,,,,,,,,,,,,,,Low,0|i001i7:,,Low,,,BTMS Sprint 1,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+{code:sql}INSERT INTO Employees (full_name, branch_id) VALUES ('Ahmed Mohamed', 1);
+SELECT * FROM Employees WHERE full_name = 'Ahmed Mohamed';{code}",,,,,,,,,,,,,10109,BTMS-15,Branches & Employees,In Progress,23/Nov/26 11:28 AM
+Branches table accepts an empty branch name,BTMS-158,10252,Bug,In Progress,BTMS,BTMS,software,Sherry Ezz,712020:22c99c33-5463-4824-8fdb-80c0cc4f477f,,Medium,,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,23/Nov/26 11:28 AM,23/Nov/26 11:28 AM,23/Nov/26 11:40 AM,,,0,,"The name column is NOT NULL, but an empty string is still accepted. NOT NULL does not protect against a name with no meaning.",,Mohamed Hassan,712020:f39510ef-7b99-4875-ab65-2fa7c184a520,,,,,,,,,BTMS-15,BTMS-70,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,23/Nov/26 11:27 AM;ug:064f3984-cdbd-4c1c-a03d-b5297d2583ce;Screenshot (83).png;https://sherryezz04.atlassian.net/rest/api/3/attachment/content/10019,,,Insert succeeded (1 row affected) and a branch with an empty name was stored,{},,,,,Insert rejected,,,,,,,,,,,,,,,,Medium,0|i001ip:,,Medium,,,BTMS Sprint 1,,,,,,,"# Open MySQL Workbench.
+# Select the BTMS database.
+# Execute:
+
+{code:sql}INSERT INTO Branches (name, location) VALUES ('', 'ALEX');
+SELECT * FROM Branches ORDER BY branch_id;{code}",,,,,,,,,,,,,10109,BTMS-15,Branches & Employees,In Progress,23/Nov/26 11:28 AM
